@@ -5,21 +5,21 @@
 class Nlq < Formula
   desc "Natural-language databases — talk to your data, ship without a backend."
   homepage "https://nlqdb.com"
-  version "0.1.35"
+  version "0.1.36"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.35/nlq_0.1.35_macOS_x86_64_homebrew.tar.gz"
-      sha256 "f61d0c180e89ad5fd982267060cc7df009880aafdd086555ba93254f4adb6aa2"
+      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.36/nlq_0.1.36_macOS_x86_64_homebrew.tar.gz"
+      sha256 "ebb6b1d6ad11b5435e6799bc61850c590e9706a635444e341e63f172bd5d9181"
 
       define_method(:install) do
         bin.install "nlq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.35/nlq_0.1.35_macOS_arm64_homebrew.tar.gz"
-      sha256 "5cd054a1396edbebe6d58b97b5c0904cd39db522d46d9ee44565dea7acc23d7f"
+      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.36/nlq_0.1.36_macOS_arm64_homebrew.tar.gz"
+      sha256 "8ed49d3965ea85bd9ac0d51182b33bbef931cbcf39fd26c1746fd7b656bbfce4"
 
       define_method(:install) do
         bin.install "nlq"
@@ -29,15 +29,15 @@ class Nlq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.35/nlq_0.1.35_linux_x86_64_homebrew.tar.gz"
-      sha256 "9093e7517521317e4de86531b7b289c593d551f10cea8299d4af6cd0f8033eec"
+      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.36/nlq_0.1.36_linux_x86_64_homebrew.tar.gz"
+      sha256 "35a57f48e3954af3c456180b6c3f9b2f556151bd0ce0b664bf2ab902cbfab092"
       define_method(:install) do
         bin.install "nlq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.35/nlq_0.1.35_linux_arm64_homebrew.tar.gz"
-      sha256 "069dc53654f33aada2773a8482cba4ed74482da3d98c329225c9c22bdebc94bc"
+      url "https://github.com/nlqdb/nlqdb/releases/download/v0.1.36/nlq_0.1.36_linux_arm64_homebrew.tar.gz"
+      sha256 "6a68f08ffd7ccb9c984f8b457ab0d6578e38a2ebf27e853e75d159662ba28570"
       define_method(:install) do
         bin.install "nlq"
       end
